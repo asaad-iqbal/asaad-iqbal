@@ -4,9 +4,43 @@ I am an AI engineer with six years of Python, and Infrastructure Lead at Optikka
 
 **[asaadiqbal.com](https://asaadiqbal.com/)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/asaadiqbal)** &nbsp;·&nbsp; **[Write to me](https://asaadiqbal.com/#contact)**
 
-## Projects you can try
+## Code you can run
 
-Click a picture. Each project has its own page, with a small example you can try yourself.
+My own projects, written new with open or made-up data and built with an AI coding assistant. Two of them run in your browser.
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://asaad-iqbal.github.io/van-route-planner/"><img src="img/code-van-route-planner.webp" width="100%" alt="The demo: a rider does not fit, one change is tried and the new plan is shown on a map."></a></td>
+<td width="50%" valign="top">
+<h3><a href="https://asaad-iqbal.github.io/van-route-planner/">Van route planner</a></h3>
+<p>Plans shared vans for riders with fixed times. When a rider does not fit, it says why, how sure it is, and which small change would help.</p>
+<p><b>Measured:</b> On 300 tiny cases with a known best answer, it served as many riders as possible in all 300.</p>
+<p><b><a href="https://asaad-iqbal.github.io/van-route-planner/">Try it</a></b> &nbsp;·&nbsp; <b><a href="https://github.com/asaad-iqbal/van-route-planner">Read the code</a></b></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://asaad-iqbal.github.io/booking-assistant/"><img src="img/code-booking-assistant.webp" width="100%" alt="The demo: a sentence is typed, its words are underlined and a booking ticket fills in."></a></td>
+<td width="50%" valign="top">
+<h3><a href="https://asaad-iqbal.github.io/booking-assistant/">Booking assistant</a></h3>
+<p>Books a van ride from an everyday sentence. It shows what each word was used for, asks about words it cannot use, and books only after a yes. The demo uses fixed rules, not an AI model.</p>
+<p><b>Measured:</b> On 90 new conversations, 55 were right from start to end and 4 rides were booked wrongly. The page shows where it fails.</p>
+<p><b><a href="https://asaad-iqbal.github.io/booking-assistant/">Try it</a></b> &nbsp;·&nbsp; <b><a href="https://github.com/asaad-iqbal/booking-assistant">Read the code</a></b></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/asaad-iqbal/transit-trip-planner"><img src="img/code-transit-trip-planner.webp" width="100%" alt="A bus trip across Luxembourg City with one change, on a map with the steps beside it."></a></td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/asaad-iqbal/transit-trip-planner">Transit trip planner</a></h3>
+<p>Finds the bus and train trip that arrives first, on the open timetable of Luxembourg. It runs on your computer with one command.</p>
+<p><b>Measured:</b> On 200 random trips, half were answered in under 30 milliseconds, walking and map included.</p>
+<p><b><a href="https://github.com/asaad-iqbal/transit-trip-planner">Read the code</a></b></p>
+</td>
+</tr>
+</table>
+
+## Projects on my website
+
+Click a picture. Each project has its own page with a small example you can try yourself.
 
 <table>
 <tr>
@@ -128,6 +162,6 @@ Click a picture. Each project has its own page, with a small example you can try
 
 All 42 projects are on [asaadiqbal.com](https://asaadiqbal.com/).
 
-## Where is the code?
+## Where is the code of these projects?
 
 Most of it belongs to the companies I built it for, so it is not on GitHub. The project pages show how each one works, what I did and what the team did. Their examples use made-up data.
