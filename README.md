@@ -6,7 +6,7 @@ I am an AI engineer with six years of Python, and Infrastructure Lead at Optikka
 
 ## Code you can run
 
-My own projects, written new with open or made-up data and built with an AI coding assistant. Two of them run in your browser.
+My own projects, written new with open or made-up data and built with an AI coding assistant. Three of them run in your browser.
 
 <table>
 <tr>
@@ -16,6 +16,15 @@ My own projects, written new with open or made-up data and built with an AI codi
 <p>Plans shared vans for riders with fixed times. When a rider does not fit, it says why, how sure it is, and which small change would help.</p>
 <p><b>Measured:</b> On 300 tiny cases with a known best answer, it served as many riders as possible in all 300.</p>
 <p><b><a href="https://asaad-iqbal.github.io/van-route-planner/">Try it</a></b> &nbsp;·&nbsp; <b><a href="https://github.com/asaad-iqbal/van-route-planner">Read the code</a></b></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://asaad-iqbal.github.io/pdf-table-reader/"><img src="img/code-pdf-table-reader.webp" width="100%" alt="The demo: a manual page with boxes over its tables; choosing a cell shows where it came from."></a></td>
+<td width="50%" valign="top">
+<h3><a href="https://asaad-iqbal.github.io/pdf-table-reader/">PDF table reader</a></h3>
+<p>Reads the tables in a PDF as data, shows where on the page each cell came from, and marks the cells it doubts. You can open your own PDF; it stays in your browser.</p>
+<p><b>Measured:</b> On 16 public web pages, 65% of the cells it read were right. A common tool, pdfplumber with its default settings, got 32%.</p>
+<p><b><a href="https://asaad-iqbal.github.io/pdf-table-reader/">Try it</a></b> &nbsp;·&nbsp; <b><a href="https://github.com/asaad-iqbal/pdf-table-reader">Read the code</a></b></p>
 </td>
 </tr>
 <tr>
