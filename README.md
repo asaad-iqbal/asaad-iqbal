@@ -8,7 +8,7 @@ I am an AI engineer with six years of Python, and Infrastructure Lead at Optikka
 
 My own projects, written new with open or made-up data and built with an AI coding assistant. Three of them run in your browser.
 
-<a href="https://asaad-iqbal.github.io/van-route-planner/"><img align="left" width="400" vspace="10" src="img/code-van-route-planner.webp" alt="The demo: a rider does not fit, one change is tried and the new plan is shown on a map."></a>
+<a href="https://asaad-iqbal.github.io/van-route-planner/"><img align="left" width="400" src="img/code-van-route-planner.webp" alt="The demo: a rider does not fit, one change is tried and the new plan is shown on a map."></a>
 
 ### [Van route planner](https://asaad-iqbal.github.io/van-route-planner/)
 
@@ -20,7 +20,7 @@ Plans shared vans for riders with fixed times. When a rider does not fit, it say
 
 <br clear="all">
 
-<a href="https://asaad-iqbal.github.io/pdf-table-reader/"><img align="left" width="400" vspace="10" src="img/code-pdf-table-reader.webp" alt="The demo: a manual page with boxes over its tables; choosing a cell shows where it came from."></a>
+<a href="https://asaad-iqbal.github.io/pdf-table-reader/"><img align="left" width="400" src="img/code-pdf-table-reader.webp" alt="The demo: a manual page with boxes over its tables; choosing a cell shows where it came from."></a>
 
 ### [PDF table reader](https://asaad-iqbal.github.io/pdf-table-reader/)
 
@@ -32,7 +32,7 @@ Reads the tables in a PDF as data, shows where on the page each cell came from, 
 
 <br clear="all">
 
-<a href="https://asaad-iqbal.github.io/booking-assistant/"><img align="left" width="400" vspace="10" src="img/code-booking-assistant.webp" alt="The demo: a sentence is typed, its words are underlined and a booking ticket fills in."></a>
+<a href="https://asaad-iqbal.github.io/booking-assistant/"><img align="left" width="400" src="img/code-booking-assistant.webp" alt="The demo: a sentence is typed, its words are underlined and a booking ticket fills in."></a>
 
 ### [Booking assistant](https://asaad-iqbal.github.io/booking-assistant/)
 
@@ -44,7 +44,7 @@ Books a van ride from an everyday sentence. It shows what each word was used for
 
 <br clear="all">
 
-<a href="https://github.com/asaad-iqbal/transit-trip-planner"><img align="left" width="400" vspace="10" src="img/code-transit-trip-planner.webp" alt="A bus trip across Luxembourg City with one change, on a map with the steps beside it."></a>
+<a href="https://github.com/asaad-iqbal/transit-trip-planner"><img align="left" width="400" src="img/code-transit-trip-planner.webp" alt="A bus trip across Luxembourg City with one change, on a map with the steps beside it."></a>
 
 ### [Transit trip planner](https://github.com/asaad-iqbal/transit-trip-planner)
 
