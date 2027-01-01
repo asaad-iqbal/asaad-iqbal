@@ -2,6 +2,8 @@
 
 I am an AI engineer with six years of Python, and Infrastructure Lead at Optikka. I work remotely from Islamabad, Pakistan, and I am open to freelance and part-time work.
 
+My work at Optikka is in private repositories, so the graph on this page shows only a small part of what I do.
+
 **[asaadiqbal.com](https://asaadiqbal.com/)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/asaadiqbal)** &nbsp;·&nbsp; **[Write to me](https://asaadiqbal.com/#contact)**
 
 ## Code you can run
